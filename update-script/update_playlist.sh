@@ -21,7 +21,7 @@ NC='\033[0m'
 print_banner() {
     echo -e "${CYAN}"
     echo "╔══════════════════════════════════════╗"
-    echo "║   dhanytv Manual Update Script       ║"
+    echo "║   Manual Update Script       ║"
     echo "║   Playlist + Intl + EPG Generator    ║"
     echo "╚══════════════════════════════════════╝"
     echo -e "${NC}"
