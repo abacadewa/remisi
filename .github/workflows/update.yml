@@ -295,3 +295,10 @@ jobs:
           echo "EPG Size  : $(du -h epg.xml 2>/dev/null | cut -f1 || echo 'N/A')"
           echo "Perubahan : ${{ steps.check_changes.outputs.has_changes }}"
           echo "============================================"
+
+      - name: Sort Playlist Deterministically (fix urutan acak dari source)
+        run: |
+          echo "=== Sorting playlist for deterministic order ==="
+          python3 sort_playlist.py
+          echo "Playlist sekarang ter-sort berdasarkan nama channel (tvg-name), grup, dan tvg-id."
+          echo "Urutan akan konsisten across runs regardless of source order."
