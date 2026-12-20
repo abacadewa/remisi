@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/abacadewa/remisi/refs/heads/main/epg.xml"
 
-#EXTINF:-1 group-title="YouTube LIVE",Rans Entertainment Live
+#EXTINF:-1 tvg-id="YouTube.id" tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="Rans Entertainment Live",LIVE
 https://www.youtube.com/@RansEntertainment/streams
 
 
