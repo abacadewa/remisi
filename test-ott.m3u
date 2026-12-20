@@ -1,7 +1,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/abacadewa/remisi/refs/heads/main/epg.xml"
 
 #EXTINF:-1 tvg-id="YouTube.id" tvg-logo="https://kokotv.my.id/Foto/kokotvevent.jpeg" group-title="Rans Entertainment Live",LIVE
-https://www.youtube.com/@RansEntertainment/streams
+#https://www.youtube.com/@RansEntertainment/streams
 
 
 #EXTINF:-1 tvg-id="SCTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/kH-K9J4cROqL0TZrAyQhw7P5pBk=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/204/4e9f5c.png" group-title="Indonesia Channels",SCTV HD
