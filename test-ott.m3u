@@ -57,10 +57,10 @@ https://op-group1-densxvisionhd-1.dens.tv/h/h40/01.m3u8
 https://astatv.karaa.web.id/api/s/5486.m3u8
 
 #EXTINF:-1 tvg-id="iNews.id" tvg-logo="https://thumbor.prod.vidiocdn.com/wSfbef0k6V3fn7rnZa4azgVrLcM=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/728/eb7747.png" group-title="Indonesia Channels",iNews HD
-https://cdn.pishow.tv/ott/live/411/master.m3u8
+https://astatv.karaa.web.id/api/s/5106.m3u8
 
-#EXTINF:-1 tvg-id="725" tvg-name="MNC Entertainment" tvg-logo="https://astatv.karaa.web.id/api/lg?t=o5WOK47X4gLc-tkNirpX0TeOld1auinVsaMq_TvKzc9mGfwO_kxuOsu-Dbfsxk8hHDFPGAEY2aLVYS5ASDmW9f_IMy7DQazykCKUnJWGdL3MYhCzvifmC1SctFSygV0uTSid2rKf8JcE7SgFvyE1a1LdVUnZX59kiOaSI5Az1nQg23Sj631CKko9AQi878Rb6rbqRUu4G5KcJKnSMz1laiEMF7-gY2mD1Xzbevk2I-I" group-title="Indonesia Channels",MNC Entertainment
-https://astatv.karaa.web.id/api/s/725.m3u8
+#EXTINF:-1 tvg-id="KompasTV.id" tvg-name="KompasTV" tvg-logo="https://astatv.karaa.web.id/api/lg?t=o5WOK47X4gLc-tkNirpX0TeOld1auinVsaMq_TvKzc9mGfwO_kxuOsu-Dbfsxk8hHDFPGAEY2aLVYS5ASDmW9f_IMy7DQazykCKUnJWGdL3MYhCzvifmC1SctFSygV0uTSid2rKf8JcE7SgFvyE1a1LdVUnZX59kiOaSI5Az1nQg23Sj631CKko9AQi878Rb6rbqRUu4G5KcJKnSMz1laiEMF7-gY2mD1Xzbevk2I-I" group-title="Indonesia Channels",MNC Entertainment
+https://astatv.karaa.web.id/api/s/18.m3u8
 
 #EXTINF:-1 tvg-id="RTV.id" group-title="Indonesia Channels",RTV (Indihome)
 https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8
