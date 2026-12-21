@@ -134,7 +134,7 @@ jobs:
           # Re-fix ClearKeys after final cleanup
           FIX_CLEARKEY_URLS="${{ secrets.PLAYLIST_SOURCE_2 }}" python3 update-script/fix_clearkeys.py test.m3u
           echo "Playlist channels : $(grep -c '#EXTINF' test.m3u || echo '0')"
-          echo "OTT channels      : $(grep -c '#EXTINF' test-ott.m3u || echo '0')"
+          echo "OTT channels      : $(grep -c '#EXTINF' test-HLS.m3u || echo '0')"
           # Validate OTT: must not contain active .mpd (DASH) URLs
           DASH_IN_OTT=$(grep -v '^#' test-ott.m3u | grep -c '\.mpd' || true)
           if [ "$DASH_IN_OTT" -gt 0 ]; then
@@ -260,7 +260,7 @@ jobs:
       - name: Check for Changes
         id: check_changes
         run: |
-          CHANGED_FILES=$(git status --porcelain -- test.m3u test-ott.m3u epg.xml update-script/)
+          CHANGED_FILES=$(git status --porcelain -- test.m3u test-HLS.m3u epg.xml update-script/)
           if [ -z "$CHANGED_FILES" ]; then
             echo "has_changes=false" >> $GITHUB_OUTPUT
           else
@@ -277,7 +277,7 @@ jobs:
           git add test.m3u test-ott.m3u epg.xml update-script/
           COMMIT_DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
           CHANNEL_COUNT=$(grep -c '#EXTINF' test.m3u || echo "0")
-          OTT_CHANNEL_COUNT=$(grep -c '#EXTINF' test-ott.m3u 2>/dev/null || echo "0")
+          OTT_CHANNEL_COUNT=$(grep -c '#EXTINF' test-HLS.m3u 2>/dev/null || echo "0")
           EPG_CHANNELS=$(grep -c '<channel ' epg.xml 2>/dev/null || echo "0")
           git commit -m "auto-update: Playlist + OTT + EPG ($CHANNEL_COUNT ch, $OTT_CHANNEL_COUNT OTT, $EPG_CHANNELS EPG) - $COMMIT_DATE"
           git push
@@ -290,7 +290,7 @@ jobs:
           echo "============================================"
           echo "Tanggal   : $(date -u '+%Y-%m-%d %H:%M UTC')"
           echo "Channel   : $(grep -c '#EXTINF' test.m3u 2>/dev/null || echo 'N/A')"
-          echo "OTT Ch    : $(grep -c '#EXTINF' test-ott.m3u 2>/dev/null || echo 'N/A')"
+          echo "OTT Ch    : $(grep -c '#EXTINF' test-HLS.m3u 2>/dev/null || echo 'N/A')"
           echo "EPG Ch    : $(grep -c '<channel ' epg.xml 2>/dev/null || echo 'N/A')"
           echo "EPG Size  : $(du -h epg.xml 2>/dev/null | cut -f1 || echo 'N/A')"
           echo "Perubahan : ${{ steps.check_changes.outputs.has_changes }}"
