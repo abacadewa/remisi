@@ -136,7 +136,7 @@ jobs:
           echo "Playlist channels : $(grep -c '#EXTINF' test.m3u || echo '0')"
           echo "OTT channels      : $(grep -c '#EXTINF' test-HLS.m3u || echo '0')"
           # Validate OTT: must not contain active .mpd (DASH) URLs
-          DASH_IN_OTT=$(grep -v '^#' test-ott.m3u | grep -c '\.mpd' || true)
+          DASH_IN_OTT=$(grep -v '^#' test-HLS.m3u | grep -c '\.mpd' || true)
           if [ "$DASH_IN_OTT" -gt 0 ]; then
             echo "ERROR: OTT playlist mengandung $DASH_IN_OTT channel DASH (.mpd)!"
             echo "  cleanup_playlist.py seharusnya membuang semua DASH dari OTT."
@@ -266,7 +266,7 @@ jobs:
           else
             echo "has_changes=true" >> $GITHUB_OUTPUT
             echo "$CHANGED_FILES"
-            git diff --stat test.m3u test-ott.m3u epg.xml update-script/ || true
+            git diff --stat test.m3u test-HLS.m3u epg.xml update-script/ || true
           fi
 
       - name: Commit and Push Changes
@@ -274,7 +274,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add test.m3u test-ott.m3u epg.xml update-script/
+          git add test.m3u test-HLS.m3u epg.xml update-script/
           COMMIT_DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
           CHANNEL_COUNT=$(grep -c '#EXTINF' test.m3u || echo "0")
           OTT_CHANNEL_COUNT=$(grep -c '#EXTINF' test-HLS.m3u 2>/dev/null || echo "0")
