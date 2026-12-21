@@ -30,7 +30,7 @@ jobs:
       - name: Download Latest Source
         env:
           SRC: ${{ secrets.PLAYLIST_SOURCE }}
-          SRC2: ${{ secrets.PLAYLIST_SOURCE_2 }}
+          SRC2: ${{ secrets.PLAYLIST_SOURCE }}
         run: |
           if [ -z "$SRC" ]; then
             echo "ERROR: Secret PLAYLIST_SOURCE belum diset!"
