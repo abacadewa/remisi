@@ -8,33 +8,18 @@ https://astatv.karaa.web.id/api/s/871.m3u8
 #EXTINF:-1 tvg-id="Indosiar.id" tvg-logo="https://thumbor.prod.vidiocdn.com/0plBZ7Gso7gNBJxid9ksA8HMGxc=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/205/54ab19.png" group-title="Indonesia Channels",Indosiar HD
 https://astatv.karaa.web.id/api/s/1053.m3u8
 
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 #EXTINF:-1 tvg-id="rcti.id" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/RCTI.png" tvg-country="ID" group-title="RCTI+ Free",RCTI (RCTI+)
-https://poclive2.rctiplus.id/rcti-sdi.m3u8
+https://poclive2.rctiplus.id/rcti-sdi.m3u8|Referer=https://www.rctiplus.com/|User-Agent=android-R+
 
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 #EXTINF:-1 tvg-id="mnctv.id" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/MNCTV.png" tvg-country="ID" group-title="RCTI+ Free",MNCTV (RCTI+)
-https://poclive2.rctiplus.id/mnctv-sdi.m3u8
+https://poclive2.rctiplus.id/mnctv-sdi.m3u8|Referer=https://www.rctiplus.com/|User-Agent=android-R+
 
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 #EXTINF:-1 tvg-id="gtv.id" tvg-name="GTV" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/GTV.png" tvg-country="ID" group-title="RCTI+ Free",GTV (RCTI+)
-https://poclive2.rctiplus.id/gtv-sdi.m3u8
+https://poclive2.rctiplus.id/gtv-sdi.m3u8|Referer=https://www.rctiplus.com/|User-Agent=android-R+
 
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
 #EXTINF:-1 tvg-id="inews.id" tvg-name="INEWS" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/iNews.png" tvg-country="ID" group-title="RCTI+ Free",INEWS (RCTI+)
-https://poclive2.rctiplus.id/inews-sdi.m3u8
+https://poclive2.rctiplus.id/inews-sdi.m3u8|Referer=https://www.rctiplus.com/|User-Agent=android-R+
+
 
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
