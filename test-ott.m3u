@@ -9,13 +9,12 @@ https://astatv.karaa.web.id/api/s/871.m3u8
 https://astatv.karaa.web.id/api/s/1053.m3u8
 
 #EXTINF:-1 tvg-id="rcti.id" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/RCTI.png" tvg-country="ID" group-title="RCTI+ Free",RCTI (RCTI+)
-https://kocak.abahdi.workers.dev/rcti-proxy.m3u
+https://kocak.abahdi.workers.dev/rcti-sdi.m3u
 
 #EXTINF:-1 tvg-id="mnctv.id" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/MNCTV.png" tvg-country="ID" group-title="RCTI+ Free",MNCTV (RCTI+)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
+#EXTVLCOPT:http-origin=https://www.rctiplus.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 6.01; en-us; Galaxy Nexus Build/ICL53F) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30
 https://kocak.abahdi.workers.dev/mnctv-sdi.m3u8
 
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
