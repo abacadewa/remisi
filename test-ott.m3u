@@ -1725,8 +1725,6 @@ https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
 #EXTINF:-1 tvg-id="auto.new.kmovies" tvg-logo="https://cdn88-accio.its-newid.net/channel/newid_009/lg_channels/img/default/channel_logo/channel_logo.png" group-title="Korea",NEW KMOVIES
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=7737
 
-#EXTINF:-1 tvg-id="398" tvg-name="TCM 10 HD" tvg-logo="https://astatv.karaa.web.id/api/lg?t=qQKx19WTmUugVdcjUSwWIZdYCdMxF5ZpiorYJWn5z_duy3mnex-r8-ZI95bAeuRcBDwStgcOEMlNw7CwX5dbRe_6AEZrkiDTcEqq49r51DccAw0JJbYkEA5bd7bsw0Ets4LN4PvPz_p6k-Gz9XaHoJSM8LM9TS5e89oG94CS8r-66Hv432m7BpnShUbxDsckYCirgh83FOLgEWuuFtj4vyOZ6QrouGxzMn4Z6c-_p5s" group-title="Brazil",TCM 10 HD
-https://astatv.karaa.web.id/api/s/398.m3u8
 
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.license_type=clearkey
