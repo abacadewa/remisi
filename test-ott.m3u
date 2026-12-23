@@ -12,9 +12,11 @@ https://astatv.karaa.web.id/api/s/1053.m3u8
 https://kocak.abahdi.workers.dev/rcti-sdi.m3u
 
 #EXTINF:-1 tvg-id="mnctv.id" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/MNCTV.png" tvg-country="ID" group-title="RCTI+ Free",MNCTV (RCTI+)
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-origin=https://www.rctiplus.com
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; U; Android 6.01; en-us; Galaxy Nexus Build/ICL53F) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30
+#KODIPROP:inputstream.adaptive.stream_headers=Origin=https://www.rctiplus.com
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.stream_headers=Connection=keep-alive
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=|user-agent=Mozilla/5.0 (Linux; U; Android 6.01; en-us; Galaxy Nexus Build/ICL53F) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30
 https://kocak.abahdi.workers.dev/mnctv-sdi.m3u8
 
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
