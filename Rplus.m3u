@@ -12,7 +12,7 @@ https://bit.ly/4B0unLU
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https%3A%2F%2Fpoclive2.rctiplus.id%2Fmnctv-sdi-avc1_1000000%3D17-mp4a_96000%3D1.m3u8
+https://bit.ly/4DffgzZ
 
 
 #EXTINF:-1 tvg-id="GTV.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV HD
@@ -20,7 +20,7 @@ https://kocak.abahdi.workers.dev/hls/seg?src=https%3A%2F%2Fpoclive2.rctiplus.id%
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https%3A%2F%2Fpoclive2.rctiplus.id%2Fgtv-sdi-avc1_1000000%3D7-mp4a_96000%3D1.m3u8
+https://bit.ly/4DdncBP
 
 
 #EXTINF:-1 tvg-id="iNews.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews HD
@@ -28,4 +28,4 @@ https://kocak.abahdi.workers.dev/hls/seg?src=https%3A%2F%2Fpoclive2.rctiplus.id%
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https%3A%2F%2Fpoclive2.rctiplus.id%2Finews-sdi-avc1_1000000%3D22-mp4a_96000%3D1.m3u8
+https://bit.ly/3WLFQQH
