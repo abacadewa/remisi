@@ -5,7 +5,7 @@
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https%3A%2F%2Fpoclive2.rctiplus.id%2Frcti-sdi-avc1_210000%3D10-mp4a_96000%3D1.m3u8
+https://bit.ly/4B0unLU
 
 #EXTINF:-1 tvg-id="MNCTV.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
