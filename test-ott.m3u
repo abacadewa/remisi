@@ -29,7 +29,6 @@ https://bit.ly/4DffgzZ
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://bit.ly/4DdncBP
 
-
 #EXTINF:-1 tvg-id="iNews.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
