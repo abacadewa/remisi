@@ -5,4 +5,4 @@
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/playlist.m3u/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
+https://kocak.abahdi.workers.dev/hls/seg?src=https%3A%2F%2Fpoclive2.rctiplus.id%2Frcti-sdi-avc1_210000%3D10-mp4a_96000%3D1.m3u8
