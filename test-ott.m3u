@@ -8,30 +8,33 @@ https://astatv.karaa.web.id/api/s/871.m3u8
 #EXTINF:-1 tvg-id="Indosiar.id" tvg-logo="https://thumbor.prod.vidiocdn.com/0plBZ7Gso7gNBJxid9ksA8HMGxc=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/205/54ab19.png" group-title="Indonesia Channels",Indosiar HD
 https://astatv.karaa.web.id/api/s/1053.m3u8
 
-#EXTINF:-1 tvg-id="rcti.id" tvg-name="RCTI" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/RCTI.png" tvg-country="ID" group-title="RCTI+ Free",RCTI (RCTI+)
-https://kocak.abahdi.workers.dev/rcti-sdi.m3u
-
-#EXTINF:-1 tvg-id="mnctv.id" tvg-name="MNCTV" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/MNCTV.png" tvg-country="ID" group-title="RCTI+ Free",MNCTV (RCTI+)
-#KODIPROP:inputstream.adaptive.stream_headers=Origin=https://www.rctiplus.com
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com
+#EXTINF:-1 tvg-id="RCTI.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/RCTI.png",RCTI HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.stream_headers=Connection=keep-alive
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=|user-agent=Mozilla/5.0 (Linux; U; Android 6.01; en-us; Galaxy Nexus Build/ICL53F) AppleWebKit/534.30 (KHTML, like Gecko) Version/4.0 Mobile Safari/534.30
-https://kocak.abahdi.workers.dev/mnctv-sdi.m3u8
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://kocak.abahdi.workers.dev/rcti-sdi.m3u|user-agent=android-R+
 
+#EXTINF:-1 tvg-id="MNCTV.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
-#EXTINF:-1 tvg-id="gtv.id" tvg-name="GTV" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/GTV.png" tvg-country="ID" group-title="RCTI+ Free",GTV (RCTI+)
-https://kocak.abahdi.workers.dev/gtv-sdi.m3u8
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://kocak.abahdi.workers.dev/mnctv-sdi.m3u8|user-agent=android-R+
 
+#EXTINF:-1 tvg-id="GTV.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://www.rctiplus.com/|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTHTTP:{"Referer":"https://www.rctiplus.com/","User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"}
-#EXTINF:-1 tvg-id="inews.id" tvg-name="INEWS" tvg-logo="https://static.rctiplus.id/media/files/fta_rcti/Channel_Logo/iNews.png" tvg-country="ID" group-title="RCTI+ Free",INEWS (RCTI+)
-https://kocak.abahdi.workers.dev/inews-sdi.m3u8
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://kocak.abahdi.workers.dev/gtv-sdi.m3u8|user-agent=android-R+
+
+#EXTINF:-1 tvg-id="iNews.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+https://kocak.abahdi.workers.dev/inews-sdi.m3u8|user-agent=android-R+
 
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
