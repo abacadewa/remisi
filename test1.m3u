@@ -1,6 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/abacadewa/remisi/refs/heads/main/epg.xml"
 
-
 #EXTINF:-1 tvg-id="INDONESIA" tvg-name="SCTV",SCTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://m.rctiplus.com/
