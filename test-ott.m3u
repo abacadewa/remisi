@@ -2405,32 +2405,3 @@ https://pixeldrain.com/api/file/845PJ3Gb?download
 #EXTINF:-1 tvg-id="auto.virgo.and.the.sparklings" group-title="VOD INDO",Virgo and the Sparklings
 https://pixeldrain.com/api/file/st9vqZYF?download
 
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTAdjOP3BtvEicrmy-BDLS-7uUKMG9U6Wfw&usqp=CAU" group-title="CHANNEL | FIRSTMEDIA",LIVE 1
-#EXTGRP:CHANNEL | FIRSTMEDIA
-#EXTVLCOPT:http-user-agent=NSPlayer/12.00.9651.0000
-#EXTVLCOPT:http-referrer=https://mimi01eo.fut0newsiryroquite.cfd/
-https://raw.githubusercontent.com/Iqbalbala/TVINTEK/refs/heads/main/Live.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTAdjOP3BtvEicrmy-BDLS-7uUKMG9U6Wfw&usqp=CAU" group-title="CHANNEL | FIRSTMEDIA",LIVE 2
-#EXTGRP:CHANNEL | FIRSTMEDIA
-#EXTVLCOPT:http-user-agent=NSPlayer/12.00.9651.0000
-#EXTVLCOPT:http-referrer=https://mimi01eo.fut0newsiryroquite.cfd/
-https://raw.githubusercontent.com/Iqbalbala/TVINTEK/refs/heads/main/Live2.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTAdjOP3BtvEicrmy-BDLS-7uUKMG9U6Wfw&usqp=CAU" group-title="CHANNEL | FIRSTMEDIA",LIVE 3
-#EXTGRP:CHANNEL | FIRSTMEDIA
-#EXTVLCOPT:http-user-agent=NSPlayer/12.00.9651.0000
-#EXTVLCOPT:http-referrer=https://mimi01eo.fut0newsiryroquite.cfd/
-https://raw.githubusercontent.com/Iqbalbala/TVINTEK/refs/heads/main/Live3.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTAdjOP3BtvEicrmy-BDLS-7uUKMG9U6Wfw&usqp=CAU" group-title="CHANNEL | FIRSTMEDIA",LIVE 4
-#EXTGRP:CHANNEL | FIRSTMEDIA
-#EXTVLCOPT:http-user-agent=NSPlayer/12.00.9651.0000
-#EXTVLCOPT:http-referrer=https://mimi01eo.fut0newsiryroquite.cfd/
-https://raw.githubusercontent.com/Iqbalbala/TVINTEK/refs/heads/main/Live4.m3u8
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJTAdjOP3BtvEicrmy-BDLS-7uUKMG9U6Wfw&usqp=CAU" group-title="CHANNEL | FIRSTMEDIA",LIVE 5
-#EXTGRP:CHANNEL | FIRSTMEDIA
-#EXTVLCOPT:http-user-agent=NSPlayer/12.00.9651.0000
-#EXTVLCOPT:http-referrer=https://www.score808live.tv/
-https://remlegg.cachefly.net/prehes/index.m3u8
