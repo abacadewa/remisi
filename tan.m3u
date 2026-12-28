@@ -4,10 +4,15 @@
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://20.detik.com/
 #EXTVLCOPT:http-origin=https://20.detik.com/
-https://video.detik.com/transtv/smil:transtv.smil/playlist.m3u8
+https://tan.abahdi.workers.dev/transtv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://thumbor.prod.vidiocdn.com/__j35q7LPpcS2EgkR7v8GpE4USQ=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/733/ecaa60.png" group-title="Indonesia Channels",TransTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://20.detik.com/
 #EXTVLCOPT:http-origin=https://20.detik.com/
-https://video.detik.com/trans7/smil:trans7.smil/playlist.m3u8
+https://tan.abahdi.workers.dev/trans7/playlist.m3u8
+
+
+
+  https://tan.abahdi.workers.dev/cnntv/playlist.m3u8   # CNN Indonesia
+  https://tan.abahdi.workers.dev/cnbctv/playlist.m3u8   # CNBC Indonesia
