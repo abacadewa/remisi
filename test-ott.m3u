@@ -40,7 +40,7 @@ https://kokper.cu.ma/plus/rcti.php?ch=mnctv
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kokper.cu.ma/stream.php?ch=gtv
+https://kokper.cu.ma/plus/rcti.php?ch=gtv
 
 #EXTINF:-1 tvg-id="iNews.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
