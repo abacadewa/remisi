@@ -36,7 +36,7 @@ https://kokper.cu.ma/stream.php?ch=rcti
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kokper.cu.ma/playlist.php?ch=mnctv
+https://kokper.cu.ma/plus/rcti.php?ch=mnctv
 https://kokper.cu.ma/stream.php?ch=mnctv
 
 #EXTINF:-1 tvg-id="GTV.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV HD
@@ -44,6 +44,7 @@ https://kokper.cu.ma/stream.php?ch=mnctv
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
+https://kokper.cu.ma/plus/rcti.php?ch=gtv
 https://kokper.cu.ma/stream.php?ch=gtv
 
 #EXTINF:-1 tvg-id="iNews.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews HD
@@ -51,7 +52,7 @@ https://kokper.cu.ma/stream.php?ch=gtv
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kokper.cu.ma/stream.php?ch=inews
+https://kokper.cu.ma/plus/rcti.php?ch=inews
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/antv.png" group-title="Indonesia Channels", ANTV
 #EXTGRP:CHANNEL | INDONESIA
