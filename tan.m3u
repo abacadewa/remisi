@@ -28,28 +28,28 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h0235/02.m3u8
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https://poclive2.rctiplus.id/rcti-sdi-avc1_210000%3D10-mp4a_96000%3D1.m3u8
+https://kokper.cu.ma/stream.php?ch=rcti
 
 #EXTINF:-1 tvg-id="MNCTV.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/MNCTV.png",MNCTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https://poclive2.rctiplus.id/mnctv-sdi-avc1_1000000%3D17-mp4a_96000%3D1.m3u8
+https://kokper.cu.ma/stream.php?ch=mnctv
 
 #EXTINF:-1 tvg-id="GTV.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/GTV.png",GTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https://poclive2.rctiplus.id/gtv-sdi-avc1_1000000%3D7-mp4a_96000%3D1.m3u8
+https://kokper.cu.ma/stream.php?ch=gtv
 
 #EXTINF:-1 tvg-id="iNews.id" group-title="Nasional" tvg-logo="https://static.rctiplus.id/media/300/files/fta_rcti/Channel_Logo/iNews.png",iNews HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; 22021211RG) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.8010.36 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
-https://kocak.abahdi.workers.dev/hls/seg?src=https://poclive2.rctiplus.id/inews-sdi-avc1_1000000%3D22-mp4a_96000%3D1.m3u8
+https://kokper.cu.ma/stream.php?ch=inews
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/antv.png" group-title="Indonesia Channels", ANTV
 #EXTGRP:CHANNEL | INDONESIA
@@ -68,10 +68,10 @@ https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://20.detik.com/
 #EXTVLCOPT:http-origin=https://20.detik.com/
-https://sabutv.com/blog/aktif/?ch=transtv
+https://kokper.cu.ma/stream.php?ch=transtv
 
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://thumbor.prod.vidiocdn.com/-MEB2a6J4sB6SvBDimCb7JYP6WY=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/734/131514.png" group-title="Indonesia Channels",Trans7 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://20.detik.com/
 #EXTVLCOPT:http-origin=https://20.detik.com/
-https://tan.abahdi.workers.dev/trans7/playlist.m3u8
+https://kokper.cu.ma/stream.php?ch=trans7
